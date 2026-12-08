@@ -42,14 +42,14 @@ Antes de executar a aplicação, é necessário ter:
 1. Clone o repositório e acesse a pasta do projeto:
 
 ```bash
-git clone https://github.com/Aleborsa/Chatbot.git
-cd Chatbot
+  git clone https://github.com/Aleborsa/Chatbot.git
+  cd Chatbot
 ```
 
 2. (Opcional, mas recomendado) Crie e ative um ambiente virtual:
 
 ```bash
-python -m venv .venv
+  python -m venv .venv
 ```
 
 - **Windows (PowerShell):**
@@ -64,7 +64,7 @@ python -m venv .venv
 3. Instale as dependências listadas no `requirements.txt`:
 
 ```bash
-pip install -r requirements.txt
+  pip install -r requirements.txt
 ```
 
 ## Configuração da chave de API
@@ -79,23 +79,12 @@ GEMINI_API_KEY=sua_chave_de_api
 
 Substitua `sua_chave_de_api` pela chave válida da sua conta Google AI Studio.
 
-> **Segurança:** não compartilhe sua chave de API e não envie o arquivo `.env` para repositórios públicos. Recomenda-se adicionar `.env` ao `.gitignore`.
-
-Exemplo de `.gitignore`:
-
-```gitignore
-.env
-.venv/
-__pycache__/
-*.pyc
-```
-
 ## Como executar
 
 Na pasta que contém `app.py`, execute:
 
 ```bash
-streamlit run app.py
+  streamlit run app.py
 ```
 
 O Streamlit iniciará o servidor local e disponibilizará o endereço da aplicação no terminal. Abra o endereço indicado no navegador.
