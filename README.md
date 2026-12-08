@@ -3,7 +3,7 @@
 Aplicação de chat desenvolvida em **Python**, **Streamlit** e **Google Gemini**, como projeto final da disciplina **Arquitetura Transformer e Grandes Modelos de Linguagem (LLMs)**, ministrada pelo **Professor Rogério**, no Curso de Especialização em Inteligência Artificial Generativa Aplicada.
 
 - **Repositório:** https://github.com/Aleborsa/Chatbot.git
-- **Vídeo demonstrativo (YouTube):** `[adicione o link do vídeo aqui]`
+- **Vídeo demonstrativo (YouTube):** https://youtu.be/vBep8m4w44Q
 
 O projeto implementa a estratégia de raciocínio **Autoconsistência (Self-Consistency)**. Em vez de solicitar uma única resposta ao modelo, a aplicação gera múltiplos caminhos de resolução de forma independente e, em seguida, utiliza uma etapa de agregação para identificar os caminhos que sustentam a resposta selecionada.
 
